@@ -4,67 +4,49 @@
 
 Rather than treating AI as a collection of isolated tools, the project focuses on building repeatable workflows that connect content, data, automation, quality control and human decision-making.
 
-## Why I started building it
+## Why this project exists
 
-I initially used AI to make individual marketing tasks faster — research, outlining, drafting and content production.
+AI can make individual tasks faster without making the overall workflow better.
 
-But as more AI tools were added, a different problem became clear:
-
-> Faster individual tasks do not automatically create a better workflow.
-
-The bottleneck often moves somewhere else: handoffs, validation, context, data consistency, publishing or quality control.
+Research may become faster. Drafting may become faster. Metadata may become faster. But the bottleneck can simply move to context, handoffs, validation, approvals, publishing, data consistency, recovery or measurement.
 
 AI Content Tool grew from that problem.
 
-## What the project explores
-
-- AI-assisted content workflows
-- Marketing automation
-- Content lifecycle management
-- Content architecture and Content Trees
-- Product and service knowledge as structured context
-- Quality control and validation
-- Human-in-the-loop workflows
-- Workflow state and recovery
-- Versioning and dependencies
-- SEO and GEO workflows
-- Data-driven content operations
-
 ## Current direction
 
-The project is gradually evolving from an AI content generation tool toward a broader **Content Operating System** concept.
+The project is evolving from an AI-assisted content generation tool toward a broader **Content Operating System** concept: a controlled lifecycle from planning and structured context through generation, validation, publishing, measurement and iteration.
 
-The goal is not simply to generate more content.
+## Explore the public evidence
 
-The goal is to build a system where content can move through a controlled lifecycle — from input and planning to generation, validation, publishing, measurement and iteration.
+- [Evidence Pack](docs/EVIDENCE-PACK.md)
+- [System Overview](docs/SYSTEM-OVERVIEW.md)
+- [Build in Public Map](docs/BUILD-IN-PUBLIC.md)
+- [Public / Private Boundary](docs/PUBLIC-BOUNDARY.md)
 
-## Build in Public
+## Capability areas
 
-I share the thinking, experiments and lessons behind the project publicly on LinkedIn.
-
-Topics include:
-
-- Why AI can speed up tasks without fixing the workflow
-- Why adding more input does not always improve an AI tool
-- Content Trees and content architecture
-- Product Truth and quality gates
-- Workflow lifecycle and recovery
-- Versioning and dependencies
-- Designing systems for real users
+- B2B content and editorial operations
+- AI-assisted content workflows
+- Marketing automation
+- Content lifecycle and workflow state
+- SEO/GEO and performance workflows
+- Content Trees and structured context
+- Quality control and validation
+- Human-in-the-loop workflows
+- Versioning, dependencies and recovery
 
 ## Project status
 
 **Active development / ongoing experiment**
 
-The production source code is maintained privately.
+The production source code is maintained privately. This repository is the public project overview and evidence layer; it does **not** contain production source code, credentials or private operational data.
 
-This repository is a public project overview and documentation space. It does **not** contain the production source code, credentials or private operational data.
-
-## About the builder
+## Builder
 
 AI Content Tool is built by **Tuy Kbuôr**  
 Full name: **Trần Đăk Tuy Kbuôr**
 
 B2B Marketing & Marketing Operations at SV Telecom, with a growing focus on AI, automation and content systems.
 
-[LinkedIn](https://www.linkedin.com/in/tuy-kbuor)
+- LinkedIn: https://www.linkedin.com/in/tuy-kbuor
+- GitHub: https://github.com/TuyKbuor
