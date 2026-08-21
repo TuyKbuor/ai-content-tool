@@ -1,6 +1,33 @@
-# AI Content Tool — Build in Public Map
+# AI Content Tool — Build in Public
 
-The Build in Public series is not treated as a stream of unrelated posts. Each post should document one part of the system or one lesson from building it.
+AI Content Tool is being built in public by **Tuy Kbuôr (Trần Đăk Tuy Kbuôr)**.
+
+The Build in Public series is not treated as a stream of unrelated posts.
+
+Each post should document a real problem, system decision, experiment, failure, improvement or operating principle discovered while building the project.
+
+The purpose of this page is to connect:
+
+**Public content → Product decisions → System concepts → Evidence**
+
+---
+
+## Build in Public model
+
+```mermaid
+flowchart LR
+
+    A[Real problem] --> B[Build / Experiment]
+    B --> C[Observation]
+    C --> D[System decision]
+    D --> E[Public post]
+    E --> F[Evidence]
+    F --> B
+```
+
+The content series therefore acts as a public record of how the product and its operating model evolve over time.
+
+---
 
 ## Content map
 
@@ -8,47 +35,256 @@ The Build in Public series is not treated as a stream of unrelated posts. Each p
 AI Content Tool
       │
       ├── Problem
-      │     └── AI makes tasks faster, but workflow can remain slow
+      │     └── AI makes tasks faster,
+      │         but workflow can remain slow
       │
       ├── Architecture
-      │     └── Content Trees / structured context
+      │     └── Content Trees
+      │         Structured context
       │
       ├── Knowledge
-      │     └── Product Truth / source-of-truth thinking
+      │     └── Product Truth
+      │         Source-of-truth thinking
       │
       ├── Quality
-      │     └── Validation / quality gates
+      │     └── Validation
+      │         Quality gates
       │
       ├── Operations
-      │     └── Lifecycle / state / recovery
+      │     └── Lifecycle
+      │         State
+      │         Recovery
+      │
+      ├── Human Control
+      │     └── Approval
+      │         Lock / Freeze
+      │         Editorial decisions
       │
       ├── Scale
-      │     └── Versioning / dependencies
+      │     └── Versioning
+      │         Dependencies
       │
       └── Measurement
-            └── SEO / performance feedback into content operations
+            └── SEO
+                Performance feedback
+                Content opportunities
 ```
+
+---
+
+## Published and planned posts
+
+| # | System area | Topic | Status | Public evidence |
+| --- | --- | --- | --- | --- |
+| 01 | Problem / Evolution | Why I started building an AI Content Tool | Published | [System Overview](SYSTEM-OVERVIEW.md) |
+| 02 | Workflow | AI can speed up tasks without fixing the workflow | Published | [Article Workflow](../assets/screenshots/article-workflow.png) |
+| 03 | Architecture | Content Trees | Planned / next | System model / visual pending |
+| 04 | Knowledge | Product Truth / source-of-truth thinking | Planned | Documentation pending |
+| 05 | Quality | Validation and quality gates | Planned | Workflow evidence pending |
+| 06 | Operations | Lifecycle, state and recovery | Planned | [Article Workflow](../assets/screenshots/article-workflow.png) |
+| 07 | Scale | Versioning and dependencies | Planned | Documentation pending |
+| 08 | Measurement | SEO data should feed back into content operations | Planned | [SEO Command Center](../assets/screenshots/seo-dashboard.png) |
+| 09 | Editorial Operations | Content planning as an operating system | Planned | [Editorial Calendar](../assets/screenshots/editorial-calendar.png) |
+
+> Canonical LinkedIn URLs will be added to this table as posts are published and indexed.
+
+---
+
+## Evidence already connected to the series
+
+### Editorial operations
+
+![Editorial Calendar](../assets/screenshots/editorial-calendar.png)
+
+The Editorial Calendar provides public evidence for content planning, channel coordination and lifecycle management.
+
+Relevant Build in Public areas:
+
+- Content operations
+- Editorial state
+- Planning
+- Scheduling
+- Multi-channel workflows
+
+---
+
+### Content lifecycle
+
+![Article Workflow](../assets/screenshots/article-workflow.png)
+
+The Article Workflow demonstrates that the project extends beyond content generation.
+
+The workflow connects:
+
+```text
+Content
+  ↓
+Slug / State
+  ↓
+Approval
+  ↓
+Freeze / Lock
+  ↓
+SEO Metadata
+  ↓
+Featured Media
+  ↓
+WordPress
+  ↓
+Scheduling / Publishing
+```
+
+Relevant Build in Public areas:
+
+- Workflow bottlenecks
+- Human approval
+- State management
+- Quality control
+- Publishing lifecycle
+- Recovery and controlled execution
+
+---
+
+### SEO feedback loop
+
+![SEO Dashboard](../assets/screenshots/seo-dashboard.png)
+
+The SEO Command Center connects Google Search Console data back into content operations.
+
+Relevant Build in Public areas:
+
+- Measurement
+- SEO / GEO
+- Performance signals
+- Content opportunities
+- Data-driven content operations
+
+---
 
 ## Publishing rule
 
-Each public post should ideally do at least one of these:
+A Build in Public post should ideally document something that actually happened while building the system.
 
-- Explain a real problem encountered while building
-- Show a system decision and why it was made
-- Document a failed approach and what changed
-- Show a safe screenshot or architecture visual
-- Link back to a public evidence page when relevant
+Good post inputs include:
 
-## Post index
+### A real problem
 
-Add the canonical LinkedIn URL for each published post here.
+Example:
 
-| # | Topic | Status | URL |
-| --- | --- | --- | --- |
-| 01 | Why I started building an AI Content Tool | Published | Add URL |
-| 02 | AI can speed up tasks without fixing the workflow | Published | Add URL |
-| 03 | Content Trees | Planned / next | Add URL |
-| 04 | Product Truth | Planned | Add URL |
-| 05 | Validation / quality gates | Planned | Add URL |
-| 06 | Lifecycle / state / recovery | Planned | Add URL |
-| 07 | Versioning / dependencies | Planned | Add URL |
+> Individual AI tasks became faster, but the complete workflow did not.
+
+### A system decision
+
+Example:
+
+> Generated content should be frozen after approval instead of being freely regenerated.
+
+### A failed approach
+
+Example:
+
+> Adding more context did not automatically improve output quality.
+
+### An operational bottleneck
+
+Example:
+
+> The bottleneck moved from drafting to review and publishing.
+
+### A new system concept
+
+Examples:
+
+- Content Trees
+- Product Truth
+- Quality Gates
+- Workflow State
+- Recovery
+- Versioning
+
+### New evidence
+
+Examples:
+
+- Product screenshot
+- Workflow diagram
+- Architecture model
+- Performance dashboard
+- Before / after system state
+
+---
+
+## Post structure
+
+A useful Build in Public post generally follows:
+
+```text
+Observation
+     ↓
+Problem
+     ↓
+What I tried
+     ↓
+What happened
+     ↓
+What changed
+     ↓
+System lesson
+```
+
+The objective is not to make every post a product announcement.
+
+The objective is to document **how the system is being understood and improved**.
+
+---
+
+## Relationship to the project
+
+Build in Public content is a supporting evidence layer.
+
+```text
+AI Content Tool
+      │
+      ├── Product
+      │     └── Private production implementation
+      │
+      ├── Public Evidence
+      │     ├── Screenshots
+      │     ├── System documentation
+      │     └── Evidence Pack
+      │
+      └── Build in Public
+            ├── Problems
+            ├── Decisions
+            ├── Experiments
+            ├── Failures
+            └── Lessons
+```
+
+This allows public content to explain **why the system exists and how it evolves**, while the repository provides more persistent evidence of the project itself.
+
+---
+
+## Current evidence
+
+See:
+
+- [Evidence Pack](EVIDENCE-PACK.md)
+- [System Overview](SYSTEM-OVERVIEW.md)
+- [Public / Private Boundary](PUBLIC-BOUNDARY.md)
+- [Editorial Calendar](../assets/screenshots/editorial-calendar.png)
+- [Article Workflow](../assets/screenshots/article-workflow.png)
+- [SEO Command Center](../assets/screenshots/seo-dashboard.png)
+
+---
+
+## Builder
+
+AI Content Tool is an ongoing project by **Tuy Kbuôr**.
+
+Full name: **Trần Đăk Tuy Kbuôr**
+
+B2B Marketing & Marketing Operations at SV Telecom, with a growing focus on AI, automation and content systems.
+
+- LinkedIn: https://www.linkedin.com/in/tuy-kbuor
+- GitHub: https://github.com/TuyKbuor
