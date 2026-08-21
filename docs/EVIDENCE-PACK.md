@@ -54,7 +54,31 @@ AI Content Tool started as a way to generate content more efficiently and gradua
 - Validation and quality gates
 - Workflow state, recovery, versioning and dependencies
 
-## 4. Evolution
+## 4. Visual evidence
+
+### Editorial operations
+
+![Editorial Calendar](../assets/screenshots/editorial-calendar.png)
+
+**Editorial Calendar** shows content planning across multiple channels and workflow views, including calendar, list and Kanban. It provides a shared operational view of planned, in-progress, scheduled and published content.
+
+### Article workflow and publishing lifecycle
+
+![Article Workflow](../assets/screenshots/article-workflow.png)
+
+**Article Workflow** connects content approval, slug control, content preview, featured media, SEO metadata and WordPress publishing state in one operating flow.
+
+This reflects a shift from one-shot AI generation toward controlled content lifecycle management.
+
+### SEO and performance workflow
+
+![SEO Dashboard](../assets/screenshots/seo-dashboard.png)
+
+**SEO Command Center** connects Google Search Console data with content operations.
+
+The dashboard tracks keyword visibility, Top 3 / Top 10 positions, landing pages, impressions, clicks and CTR, while also allowing SEO findings to feed back into content creation workflows.
+
+## 5. Evolution
 
 ```text
 AI-assisted tasks
@@ -72,7 +96,7 @@ Content system / operating-system direction
 
 The key shift is from asking **“How can AI generate this content?”** to asking **“What system should this content move through before and after AI is involved?”**
 
-## 5. Evidence matrix
+## 6. Evidence matrix
 
 | Claim | Evidence type | Public status |
 | --- | --- | --- |
@@ -86,7 +110,7 @@ The key shift is from asking **“How can AI generate this content?”** to aski
 | Production implementation exists | Private production repository | Intentionally private |
 | Build decisions and lessons are shared publicly | LinkedIn Build in Public series | Public; post index pending |
 
-## 6. Evidence still to add
+## 7. Evidence still to add
 
 The next public-proof layer should be visual rather than more prose:
 
@@ -99,7 +123,7 @@ The next public-proof layer should be visual rather than more prose:
 - Links to selected Build in Public posts
 - Milestone/changelog page
 
-## 7. Builder
+## 8. Builder
 
 **Tuy Kbuôr**  
 Full name: **Trần Đăk Tuy Kbuôr**
