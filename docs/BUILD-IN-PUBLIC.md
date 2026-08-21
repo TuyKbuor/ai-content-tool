@@ -74,17 +74,19 @@ AI Content Tool
 
 ## Published and planned posts
 
-| # | System area | Topic | Status | Public evidence |
-| --- | --- | --- | --- | --- |
-| 01 | Problem / Evolution | Why I started building an AI Content Tool | Published | [System Overview](SYSTEM-OVERVIEW.md) |
-| 02 | Workflow | AI can speed up tasks without fixing the workflow | Published | [Article Workflow](../assets/screenshots/article-workflow.png) |
-| 03 | Architecture | Content Trees | Planned / next | System model / visual pending |
-| 04 | Knowledge | Product Truth / source-of-truth thinking | Planned | Documentation pending |
-| 05 | Quality | Validation and quality gates | Planned | Workflow evidence pending |
-| 06 | Operations | Lifecycle, state and recovery | Planned | [Article Workflow](../assets/screenshots/article-workflow.png) |
-| 07 | Scale | Versioning and dependencies | Planned | Documentation pending |
-| 08 | Measurement | SEO data should feed back into content operations | Planned | [SEO Command Center](../assets/screenshots/seo-dashboard.png) |
-| 09 | Editorial Operations | Content planning as an operating system | Planned | [Editorial Calendar](../assets/screenshots/editorial-calendar.png) |
+| # | System area | Topic | Status | Canonical post | Public evidence |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Problem / Evolution | Why I started building an AI Content Tool | Published | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7495038194904739840/) | [System Overview](SYSTEM-OVERVIEW.md) |
+| 02 | Workflow | AI can speed up tasks without fixing the workflow | Published | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7495389061767921664/) | [Article Workflow](../assets/screenshots/article-workflow.png) |
+| 03 | Evolution / Architecture | I wasn't trying to build just an AI Content Tool | Published | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7496136467669245952/) | [System Overview](SYSTEM-OVERVIEW.md) |
+| 04 | Architecture | Content Trees / seeing content as a tree | Published | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7496472417649823744/) | System model / visual pending |
+| 05 | Knowledge / Context | When more input does not necessarily make the tool better | Planned / next | — | Documentation pending |
+| 06 | Quality | Validation and quality gates | Planned | — | Workflow evidence pending |
+| 07 | Operations | Lifecycle, state and recovery | Planned | — | [Article Workflow](../assets/screenshots/article-workflow.png) |
+| 08 | Knowledge / Governance | Product Truth / source-of-truth thinking | Planned | — | Documentation pending |
+| 09 | Scale | Versioning and dependencies | Planned | — | Documentation pending |
+| 10 | Measurement | SEO data should feed back into content operations | Planned | — | [SEO Command Center](../assets/screenshots/seo-dashboard.png) |
+| 11 | Editorial Operations | Content planning as an operating system | Planned | — | [Editorial Calendar](../assets/screenshots/editorial-calendar.png) |
 
 > Canonical LinkedIn URLs will be added to this table as posts are published and indexed.
 
