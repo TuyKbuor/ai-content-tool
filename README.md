@@ -35,6 +35,22 @@ The project is evolving from an AI-assisted content generation tool toward a bro
 - Human-in-the-loop workflows
 - Versioning, dependencies and recovery
 
+## Product evidence
+
+### Editorial Calendar
+
+![Editorial Calendar](assets/screenshots/editorial-calendar.png)
+
+### Article Workflow
+
+![Article Workflow](assets/screenshots/article-workflow.png)
+
+### SEO Command Center
+
+![SEO Dashboard](assets/screenshots/seo-dashboard.png)
+
+More evidence and system documentation: [Evidence Pack](docs/EVIDENCE-PACK.md)
+
 ## Project status
 
 **Active development / ongoing experiment**
